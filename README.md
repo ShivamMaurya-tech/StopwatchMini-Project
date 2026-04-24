@@ -1,1 +1,1 @@
-# this is Stopwatch Mini Project
+# This is Stopwatch Mini Project
